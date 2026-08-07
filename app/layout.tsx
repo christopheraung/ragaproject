@@ -1,16 +1,9 @@
 import type { Metadata } from "next";
-import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "The Raga Workshop — Empowering your fundraising",
-  description: "A practical fundraising workshop and eight-note campaign framework for non-profit organisations.",
-  other: {
-    "codex-preview": "development",
-  },
-  icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
-  },
+  title: "The Raga Project — Strategic insight for non-profits",
+  description:
+    "An economic consultancy and eight-note campaign framework for non-profit organisations in Singapore.",
 };
 
 export default function RootLayout({
